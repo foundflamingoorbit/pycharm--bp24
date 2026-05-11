@@ -1,4 +1,4 @@
-# 
+# Enhance JetBrains PyCharm for PC | JetBrains PyCharm for Windows with updated Plugin for JetBrains PyCharm for PC | JetBrains PyCharm for Windows - terminal-integration and
 
 
 
